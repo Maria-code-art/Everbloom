@@ -1,0 +1,405 @@
+/* --- Styles for style3.css --- */
+
+/* If you have existing global styles, ensure they are also present in this file */
+
+/* Ensure these global variables are defined if not already in style3.css */
+/* If they are in another CSS file that is linked, that's fine too. */
+/* For this example, let's assume they are in style3.css */
+:root {
+    --primary-color: #557f61; /* Green */
+    --secondary-color: #f8f8f8; /* Light background */
+    --text-color: #333;
+    --light-text-color: #555;
+    --accent-color: #4a7256; /* Darker green for hover */
+    --white-color: #fff;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --light-shadow-color: rgba(0, 0, 0, 0.08);
+    --card-shadow-color: rgba(0, 0, 0, 0.1);
+    --card-hover-shadow-color: rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+header {
+    background-color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100; /* Чтобы хедер был всегда сверху */
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li:first-child {
+    margin-left: 0;
+}
+
+.cart-link {
+    color: #333; /* Цвет значка корзины */
+    font-weight: 500; /* Полужирный шрифт */
+}
+
+/* --- Styles for Hero Section (assuming this is in style3.css too) --- */
+/* You might not need the Hero section on the delivery page itself, but if it's part of a general layout, keep it. */
+/* If delivery is a separate page, you might remove the hero section styles from style3.css */
+.hero {
+    background-color: #e8f1ec;
+    padding: 100px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    overflow: hidden;
+}
+
+.hero-content {
+    flex: 1;
+    animation: slideInFromLeft 1s ease-out forwards;
+}
+
+.hero h1 {
+    font-size: 3.8em;
+    line-height: 1.15;
+    margin-bottom: 25px;
+    color: var(--text-color);
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.15em;
+    line-height: 1.7;
+    color: var(--light-text-color);
+    margin-bottom: 40px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 18px 35px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 15px rgba(85, 127, 97, 0.4);
+}
+
+.cta-button:hover {
+    background-color: var(--accent-color);
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(85, 127, 97, 0.5);
+}
+
+.hero-image {
+    flex: 1;
+    animation: slideInFromRight 1s ease-out forwards;
+    transform: perspective(1000px) rotateY(10deg) scale(0.95);
+    animation-delay: 0.2s;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+    display: block;
+}
+
+
+/* --- New Styles for Delivery Page --- */
+
+.delivery-section {
+    padding: 100px 0;
+    background-color: var(--white-color); /* White background as per main page style */
+}
+
+.delivery-section .section-title {
+    text-align: center;
+    font-size: 3.2em; /* Larger title */
+    margin-bottom: 70px;
+    color: var(--text-color);
+    font-weight: 700;
+    animation: fadeIn 1s ease-out forwards;
+}
+
+.delivery-options-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.delivery-option {
+    background-color: var(--white-color);
+    border-radius: 12px; /* More rounded corners */
+    box-shadow: 0 8px 25px var(--card-shadow-color); /* Soft, larger shadow */
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center content within the card */
+    text-align: center;
+    padding: 30px 25px; /* Padding for content */
+    animation: fadeInUp 0.8s ease-out forwards; /* Animation for cards */
+    cursor: pointer; /* Indicate it's clickable */
+}
+
+.delivery-option:hover {
+    transform: translateY(-10px); /* More pronounced lift on hover */
+    box-shadow: 0 15px 40px var(--card-hover-shadow-color); /* Stronger shadow on hover */
+}
+
+/* Assigning staggered animation delays for each option */
+.delivery-option:nth-child(1) { animation-delay: 0.2s; }
+.delivery-option:nth-child(2) { animation-delay: 0.4s; }
+
+
+.delivery-icon {
+    font-size: 2.5em; /* Larger icon */
+    color: var(--primary-color); /* Using primary green color */
+    margin-bottom: 25px;
+    width: 60px; /* Fixed width for consistency */
+    height: 60px; /* Fixed height for consistency */
+}
+
+.option-content h3 {
+    font-size: 1.8em; /* Larger heading for option title */
+    margin-bottom: 15px;
+    color: var(--text-color);
+    font-weight: 700;
+}
+
+.option-content p {
+    font-size: 1.05em; /* Slightly larger paragraph text */
+    color: var(--light-text-color);
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.details-block {
+    width: 100%; /* Ensure details take full width */
+    text-align: left; /* Align details to the left for better readability */
+    margin-top: 20px;
+    border-top: 1px solid #eee; /* Separator line for details */
+    padding-top: 20px;
+}
+
+.details-block h4 {
+    font-size: 1.1em;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.details-block p {
+    font-size: 0.98em;
+    color: var(--text-color);
+    margin-bottom: 15px;
+    line-height: 1.5;
+    text-align: left; /* Ensure details are left-aligned */
+}
+
+.payment-info {
+    text-align: center;
+    padding: 50px 0;
+    border-top: 1px solid #eee; /* Separator line */
+    animation: fadeInUp 1s ease-out forwards;
+    animation-delay: 0.6s; /* Delay animation for payment info */
+}
+
+.payment-info .sub-title {
+    font-size: 2.2em;
+    margin-bottom: 30px;
+    color: var(--text-color);
+    font-weight: 700;
+}
+
+.payment-info p {
+    font-size: 1.1em;
+    color: var(--light-text-color);
+    margin-bottom: 20px;
+}
+
+.payment-methods {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+.payment-methods li {
+    font-size: 1.05em;
+    color: var(--text-color);
+    font-weight: 600;
+    background-color: var(--white-color); /* White background for each method */
+    padding: 10px 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px var(--light-shadow-color);
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.payment-methods li:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(85, 127, 97, 0.3);
+}
+
+
+/* Responsive Adjustments for Delivery Page */
+@media (max-width: 1024px) {
+    .delivery-section .section-title {
+        font-size: 2.8em;
+    }
+    .payment-info .sub-title {
+        font-size: 1.9em;
+    }
+}
+
+@media (max-width: 768px) {
+    .delivery-section .section-title {
+        font-size: 2.5em;
+    }
+    .delivery-options-wrapper {
+        grid-template-columns: 1fr; /* Stack options vertically on medium screens */
+    }
+    .delivery-option {
+        max-width: 450px; /* Limit width of stacked cards */
+        margin: 0 auto; /* Center them */
+    }
+    .payment-info .sub-title {
+        font-size: 2em;
+    }
+    .payment-methods {
+        flex-direction: column; /* Stack payment methods vertically */
+        align-items: center;
+    }
+    .payment-methods li {
+        width: 80%; /* Make payment method items wider when stacked */
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .delivery-section .section-title {
+        font-size: 2em;
+    }
+    .delivery-option .option-content h3 {
+        font-size: 1.5em;
+    }
+    .delivery-option .option-content p {
+        font-size: 1em;
+    }
+    .details-block h4 {
+        font-size: 1em;
+    }
+    .details-block p {
+        font-size: 0.9em;
+    }
+    .payment-info .sub-title {
+        font-size: 1.8em;
+    }
+    .payment-methods li {
+        font-size: 1em;
+        padding: 8px 15px;
+        width: 90%; /* Make them almost full width */
+    }
+}
+
+
+/* --- Animations (ensure these are in style3.css too) --- */
+@keyframes slideInFromLeft {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInFromRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* --- End of New Styles for Delivery Page --- */
+/* Footer */
+.footer {
+    background-color: #333; /* Dark footer */
+    color: #ccc; /* Lighter text for footer */
+    padding: 50px 0; /* More padding */
+    font-size: 0.95em;
+    position: relative;
+    z-index: 1; /* Ensure it's behind any overlay effects */
+}
+
+.footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer p {
+    margin-bottom: 15px;
+}
+
+.footer a {
+    color: #aaa;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: var(--white-color);
+}

@@ -1,0 +1,1857 @@
+/* Общие стили */
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+    color: #333;
+    line-height: 1.6; /* Увеличил межстрочный интервал */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #557f61; /* Приглушенный зеленый */
+    transition: color 0.3s ease; /* Плавный переход цвета при наведении */
+}
+
+a:hover {
+    color: #333; /* Более темный цвет при наведении */
+}
+
+h1, h2, h3 {
+    font-family: 'Lora', serif; /* Использовал шрифт с засечками для заголовков */
+    font-weight: 700;
+    margin-bottom: 20px;
+
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #557f61; /* Приглушенный зеленый */
+    color: #fff;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+
+}
+
+.button:hover {
+    background-color: #333;
+}
+
+.button.small {
+    padding: 8px 16px;
+    font-size: 0.9em;
+}
+
+.button.large {
+    padding: 15px 30px;
+    font-size: 1.1em;
+}
+
+/* Header */
+header {
+    background-color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100; /* Чтобы хедер был всегда сверху */
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li:first-child {
+    margin-left: 0;
+}
+
+.cart-link {
+    color: #333; /* Цвет значка корзины */
+    font-weight: 500; /* Полужирный шрифт */
+}
+
+/* Hero Section */
+.hero {
+    padding: 100px 0;
+    background-color: #f2f5f0; /* Светло-зеленый фон */
+}
+
+.hero .container {
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    flex: 1;
+    padding-right: 50px;
+}
+
+.hero-content h1 {
+    font-size: 3em;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+.hero-content p {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px; /* Слегка закругленные углы */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Catalog Section */
+.catalog {
+    padding: 80px 0;
+}
+
+.catalog h2 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 50px;
+}
+
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.catalog-item {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.catalog-item:hover {
+    transform: translateY(-5px);
+}
+
+.catalog-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.catalog-item h3 {
+    font-size: 1.3em;
+    margin: 20px;
+}
+
+.catalog-item .price {
+    font-size: 1.1em;
+    color: #557f61;
+    margin: 0 20px 20px 20px;
+}
+
+/* About Section */
+.about {
+    padding: 80px 0;
+    background-color: #f2f5f0;
+}
+
+.about .container {
+    display: flex;
+    align-items: center;
+}
+
+.about-image {
+    flex: 1;
+    text-align: center;
+    padding-right: 50px;
+}
+
+.about-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    font-size: 2.5em;
+    margin-bottom: 30px;
+}
+
+.about-content p {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 30px 0;
+    text-align: center;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer nav ul {
+    justify-content: flex-end;
+}
+
+footer nav ul li {
+    margin-left: 20px;
+}
+
+/* Анимации */
+.fade-in-title {
+    animation: fadeIn 1s ease-in-out 0.2s both;
+}
+
+.fade-in-text {
+    animation: fadeIn 1s ease-in-out 0.4s both;
+}
+
+.fade-in-button {
+    animation: fadeIn 1s ease-in-out 0.6s both;
+}
+
+.fade-in-image {
+    animation: fadeIn 1s ease-in-out 0.8s both;
+}
+
+.fade-in-item {
+    animation: fadeIn 1s ease-in-out both;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Global Styles & Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+    --primary-color: #557f61; /* Green */
+    --secondary-color: #f8f8f8; /* Light background */
+    --text-color: #333;
+    --light-text-color: #555;
+    --accent-color: #4a7256; /* Darker green for hover */
+    --white-color: #fff;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --light-shadow-color: rgba(0, 0, 0, 0.08);
+    --card-shadow-color: rgba(0, 0, 0, 0.1);
+    --card-hover-shadow-color: rgba(0, 0, 0, 0.15);
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background-color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100; /* Чтобы хедер был всегда сверху */
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li:first-child {
+    margin-left: 0;
+}
+
+.cart-link {
+    color: #333; /* Цвет значка корзины */
+    font-weight: 500; /* Полужирный шрифт */
+}
+
+/* Hero Section (similar to your main page) */
+.hero {
+    background-color: #e8f1ec; /* Light green background */
+    padding: 100px 0; /* Increased padding for more breathing room */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px; /* Space between text and image */
+    overflow: hidden; /* To contain potential animations */
+}
+
+.hero-content {
+    flex: 1;
+    animation: slideInFromLeft 1s ease-out forwards; /* Animation for content */
+}
+
+.hero h1 {
+    font-size: 3.8em; /* Larger heading */
+    line-height: 1.15;
+    margin-bottom: 25px;
+    color: var(--text-color);
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.15em; /* Slightly larger paragraph */
+    line-height: 1.7;
+    color: var(--light-text-color);
+    margin-bottom: 40px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 18px 35px; /* Larger button */
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 15px rgba(85, 127, 97, 0.4); /* Subtle shadow */
+}
+
+.cta-button:hover {
+    background-color: var(--accent-color);
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(85, 127, 97, 0.5); /* Stronger shadow on hover */
+}
+
+.hero-image {
+    flex: 1;
+    animation: slideInFromRight 1s ease-out forwards; /* Animation for image */
+    transform: perspective(1000px) rotateY(10deg) scale(0.95); /* Slight 3D effect */
+    animation-delay: 0.2s; /* Delay for image animation */
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px; /* Slightly more rounded corners */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15); /* Deeper shadow */
+    display: block; /* Removes extra space below image */
+}
+
+/* Catalog Section */
+.catalog-section {
+    padding: 100px 0; /* More padding */
+    background-color: var(--white-color);
+}
+
+.catalog-section h2 {
+    text-align: center;
+    font-size: 3.2em; /* Significantly larger heading */
+    margin-bottom: 70px; /* Increased bottom margin */
+    color: var(--text-color);
+    font-weight: 700;
+    animation: fadeIn 1s ease-out forwards; /* Fade-in animation for title */
+}
+
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px; /* Larger gap between items */
+    margin-bottom: 50px; /* Space before "Create your bouquet" button */
+}
+
+.catalog-item {
+    background-color: var(--white-color);
+    border-radius: 12px; /* More rounded corners */
+    overflow: hidden;
+    box-shadow: 0 8px 25px var(--card-shadow-color); /* Softer, larger shadow */
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    animation: fadeInUp 0.8s ease-out forwards; /* Animation for catalog items */
+}
+
+.catalog-item:nth-child(1) { animation-delay: 0.2s; }
+.catalog-item:nth-child(2) { animation-delay: 0.4s; }
+.catalog-item:nth-child(3) { animation-delay: 0.6s; }
+.catalog-item:nth-child(4) { animation-delay: 0.8s; }
+.catalog-item:nth-child(5) { animation-delay: 1s; }
+.catalog-item:nth-child(6) { animation-delay: 1.2s; }
+.catalog-item:nth-child(7) { animation-delay: 1.4s; }
+.catalog-item:nth-child(8) { animation-delay: 1.6s; }
+.catalog-item:nth-child(9) { animation-delay: 1.8s; }
+
+.catalog-item:hover {
+    transform: translateY(-10px); /* More pronounced lift on hover */
+    box-shadow: 0 15px 40px var(--card-hover-shadow-color); /* Stronger shadow on hover */
+}
+
+.catalog-item img {
+    width: 100%;
+    height: 350px; /* Significantly increased height for images */
+    object-fit: cover;
+    display: block; /* Removes extra space below image */
+    transition: transform 0.4s ease; /* Smooth image zoom */
+}
+
+.catalog-item:hover img {
+    transform: scale(1.05); /* Slightly zoom in on image */
+}
+
+.catalog-item-info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0 25px; /* Consistent padding */
+    text-align: center; /* Center align text within info block */
+}
+
+.catalog-item h3 {
+    font-size: 1.6em; /* Larger font for product titles */
+    margin: 25px 0 12px 0; /* Adjusted margin for title */
+    color: var(--text-color);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.catalog-item .description {
+    font-size: 0.98em;
+    color: var(--light-text-color);
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.catalog-item .price {
+    font-size: 1.3em; /* Larger font for price */
+    color: var(--primary-color);
+    font-weight: 700; /* Bold price */
+    margin: 0 0 25px 0; /* Adjusted margin for price */
+}
+
+/* Buttons Container */
+.buttons-container {
+    text-align: center;
+    padding: 0 25px 30px 25px; /* More padding below buttons */
+    margin-top: auto; /* Pushes buttons to the bottom */
+}
+
+.buttons-container button {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    padding: 14px 28px; /* Larger buttons */
+    border-radius: 8px; /* Rounded corners */
+    cursor: pointer;
+    font-size: 1.05em;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    margin: 0 8px; /* Space between buttons */
+    display: inline-block;
+    box-shadow: 0 3px 10px rgba(85, 127, 97, 0.3);
+}
+
+.buttons-container button:hover {
+    background-color: var(--accent-color);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(85, 127, 97, 0.4);
+}
+
+.btn-details {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    box-shadow: none;
+}
+
+.btn-details:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(85, 127, 97, 0.4);
+}
+
+
+/* Create Bouquet Button */
+.create-bouquet-container {
+    text-align: center;
+    margin-top: 60px;
+    animation: fadeInUp 1s ease-out forwards; /* Animation for button */
+    animation-delay: 2s; /* Delay button animation */
+}
+
+.btn-create-bouquet {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 18px 40px; /* Large, prominent button */
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.25em;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 20px rgba(85, 127, 97, 0.4);
+    cursor: pointer;
+    border: none; /* Remove default button border */
+}
+
+.btn-create-bouquet:hover {
+    background-color: var(--accent-color);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(85, 127, 97, 0.5);
+}
+
+/* Footer */
+.footer {
+    background-color: #333; /* Dark footer */
+    color: #ccc; /* Lighter text for footer */
+    padding: 50px 0; /* More padding */
+    font-size: 0.95em;
+    position: relative;
+    z-index: 1; /* Ensure it's behind any overlay effects */
+}
+
+.footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer p {
+    margin-bottom: 15px;
+}
+
+.footer a {
+    color: #aaa;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: var(--white-color);
+}
+
+/* Animations */
+@keyframes slideInFromLeft {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInFromRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+    .hero h1 {
+        font-size: 3em;
+    }
+    .catalog-section h2, .our-compositions h2 {
+        font-size: 2.5em;
+    }
+}
+
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav ul {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 10px;
+    }
+    .nav li {
+        margin: 5px 0;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 60px 0;
+    }
+    .hero-content {
+        margin-top: 30px;
+    }
+    .hero h1 {
+        font-size: 2.8em;
+    }
+    .hero-image {
+        transform: none; /* Remove 3D effect on smaller screens */
+        animation: none; /* Disable animation */
+    }
+    .hero-image img {
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .catalog-grid {
+        grid-template-columns: 1fr; /* Single column on smaller screens */
+    }
+    .catalog-item {
+        max-width: 400px; /* Limit width of single items */
+        margin: 0 auto; /* Center them */
+    }
+    .buttons-container button {
+        display: block; /* Stack buttons vertically */
+        margin: 10px auto; /* Center stacked buttons */
+        width: 100%;
+        max-width: 250px; /* Limit button width */
+    }
+    .btn-create-bouquet {
+        padding: 15px 30px;
+        font-size: 1.1em;
+    }
+    .footer .container {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 1.5em;
+    }
+    .hero h1 {
+        font-size: 2.2em;
+    }
+    .hero p {
+        font-size: 1em;
+    }
+    .cta-button, .btn-create-bouquet {
+        padding: 12px 25px;
+        font-size: 1em;
+    }
+    .catalog-section h2 {
+        font-size: 2em;
+    }
+    .catalog-item h3 {
+        font-size: 1.3em;
+    }
+    .catalog-item .price {
+        font-size: 1.1em;
+    }
+}
+
+/* --- Styles for style3.css --- */
+
+/* If you have existing global styles, ensure they are also present in this file */
+
+/* Ensure these global variables are defined if not already in style3.css */
+/* If they are in another CSS file that is linked, that's fine too. */
+/* For this example, let's assume they are in style3.css */
+:root {
+    --primary-color: #557f61; /* Green */
+    --secondary-color: #f8f8f8; /* Light background */
+    --text-color: #333;
+    --light-text-color: #555;
+    --accent-color: #4a7256; /* Darker green for hover */
+    --white-color: #fff;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --light-shadow-color: rgba(0, 0, 0, 0.08);
+    --card-shadow-color: rgba(0, 0, 0, 0.1);
+    --card-hover-shadow-color: rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+header {
+    background-color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100; /* Чтобы хедер был всегда сверху */
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #333;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li:first-child {
+    margin-left: 0;
+}
+
+.cart-link {
+    color: #333; /* Цвет значка корзины */
+    font-weight: 500; /* Полужирный шрифт */
+}
+
+/* --- Styles for Hero Section (assuming this is in style3.css too) --- */
+/* You might not need the Hero section on the delivery page itself, but if it's part of a general layout, keep it. */
+/* If delivery is a separate page, you might remove the hero section styles from style3.css */
+.hero {
+    background-color: #e8f1ec;
+    padding: 100px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    overflow: hidden;
+}
+
+.hero-content {
+    flex: 1;
+    animation: slideInFromLeft 1s ease-out forwards;
+}
+
+.hero h1 {
+    font-size: 3.8em;
+    line-height: 1.15;
+    margin-bottom: 25px;
+    color: var(--text-color);
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.15em;
+    line-height: 1.7;
+    color: var(--light-text-color);
+    margin-bottom: 40px;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 18px 35px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 15px rgba(85, 127, 97, 0.4);
+}
+
+.cta-button:hover {
+    background-color: var(--accent-color);
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(85, 127, 97, 0.5);
+}
+
+.hero-image {
+    flex: 1;
+    animation: slideInFromRight 1s ease-out forwards;
+    transform: perspective(1000px) rotateY(10deg) scale(0.95);
+    animation-delay: 0.2s;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+    display: block;
+}
+
+
+/* --- New Styles for Delivery Page --- */
+
+.delivery-section {
+    padding: 100px 0;
+    background-color: var(--white-color); /* White background as per main page style */
+}
+
+.delivery-section .section-title {
+    text-align: center;
+    font-size: 3.2em; /* Larger title */
+    margin-bottom: 70px;
+    color: var(--text-color);
+    font-weight: 700;
+    animation: fadeIn 1s ease-out forwards;
+}
+
+.delivery-options-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.delivery-option {
+    background-color: var(--white-color);
+    border-radius: 12px; /* More rounded corners */
+    box-shadow: 0 8px 25px var(--card-shadow-color); /* Soft, larger shadow */
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center content within the card */
+    text-align: center;
+    padding: 30px 25px; /* Padding for content */
+    animation: fadeInUp 0.8s ease-out forwards; /* Animation for cards */
+    cursor: pointer; /* Indicate it's clickable */
+}
+
+.delivery-option:hover {
+    transform: translateY(-10px); /* More pronounced lift on hover */
+    box-shadow: 0 15px 40px var(--card-hover-shadow-color); /* Stronger shadow on hover */
+}
+
+/* Assigning staggered animation delays for each option */
+.delivery-option:nth-child(1) { animation-delay: 0.2s; }
+.delivery-option:nth-child(2) { animation-delay: 0.4s; }
+
+
+.delivery-icon {
+    font-size: 2.5em; /* Larger icon */
+    color: var(--primary-color); /* Using primary green color */
+    margin-bottom: 25px;
+    width: 60px; /* Fixed width for consistency */
+    height: 60px; /* Fixed height for consistency */
+}
+
+.option-content h3 {
+    font-size: 1.8em; /* Larger heading for option title */
+    margin-bottom: 15px;
+    color: var(--text-color);
+    font-weight: 700;
+}
+
+.option-content p {
+    font-size: 1.05em; /* Slightly larger paragraph text */
+    color: var(--light-text-color);
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+.details-block {
+    width: 100%; /* Ensure details take full width */
+    text-align: left; /* Align details to the left for better readability */
+    margin-top: 20px;
+    border-top: 1px solid #eee; /* Separator line for details */
+    padding-top: 20px;
+}
+
+.details-block h4 {
+    font-size: 1.1em;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.details-block p {
+    font-size: 0.98em;
+    color: var(--text-color);
+    margin-bottom: 15px;
+    line-height: 1.5;
+    text-align: left; /* Ensure details are left-aligned */
+}
+
+.payment-info {
+    text-align: center;
+    padding: 50px 0;
+    border-top: 1px solid #eee; /* Separator line */
+    animation: fadeInUp 1s ease-out forwards;
+    animation-delay: 0.6s; /* Delay animation for payment info */
+}
+
+.payment-info .sub-title {
+    font-size: 2.2em;
+    margin-bottom: 30px;
+    color: var(--text-color);
+    font-weight: 700;
+}
+
+.payment-info p {
+    font-size: 1.1em;
+    color: var(--light-text-color);
+    margin-bottom: 20px;
+}
+
+.payment-methods {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+.payment-methods li {
+    font-size: 1.05em;
+    color: var(--text-color);
+    font-weight: 600;
+    background-color: var(--white-color); /* White background for each method */
+    padding: 10px 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px var(--light-shadow-color);
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.payment-methods li:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(85, 127, 97, 0.3);
+}
+
+
+/* Responsive Adjustments for Delivery Page */
+@media (max-width: 1024px) {
+    .delivery-section .section-title {
+        font-size: 2.8em;
+    }
+    .payment-info .sub-title {
+        font-size: 1.9em;
+    }
+}
+
+@media (max-width: 768px) {
+    .delivery-section .section-title {
+        font-size: 2.5em;
+    }
+    .delivery-options-wrapper {
+        grid-template-columns: 1fr; /* Stack options vertically on medium screens */
+    }
+    .delivery-option {
+        max-width: 450px; /* Limit width of stacked cards */
+        margin: 0 auto; /* Center them */
+    }
+    .payment-info .sub-title {
+        font-size: 2em;
+    }
+    .payment-methods {
+        flex-direction: column; /* Stack payment methods vertically */
+        align-items: center;
+    }
+    .payment-methods li {
+        width: 80%; /* Make payment method items wider when stacked */
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .delivery-section .section-title {
+        font-size: 2em;
+    }
+    .delivery-option .option-content h3 {
+        font-size: 1.5em;
+    }
+    .delivery-option .option-content p {
+        font-size: 1em;
+    }
+    .details-block h4 {
+        font-size: 1em;
+    }
+    .details-block p {
+        font-size: 0.9em;
+    }
+    .payment-info .sub-title {
+        font-size: 1.8em;
+    }
+    .payment-methods li {
+        font-size: 1em;
+        padding: 8px 15px;
+        width: 90%; /* Make them almost full width */
+    }
+}
+
+
+/* --- Animations (ensure these are in style3.css too) --- */
+@keyframes slideInFromLeft {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInFromRight {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* --- End of New Styles for Delivery Page --- */
+/* Footer */
+.footer {
+    background-color: #333; /* Dark footer */
+    color: #ccc; /* Lighter text for footer */
+    padding: 50px 0; /* More padding */
+    font-size: 0.95em;
+    position: relative;
+    z-index: 1; /* Ensure it's behind any overlay effects */
+}
+
+.footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer p {
+    margin-bottom: 15px;
+}
+
+.footer a {
+    color: #aaa;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: var(--white-color);
+}
+/* --- New Styles for Contact Page --- */
+
+.contact-section {
+    padding: 100px 0;
+    background-color: var(--white-color);
+}
+
+.contact-section .section-title {
+    text-align: center;
+    font-size: 3.2em;
+    margin-bottom: 70px;
+    color: var(--text-color);
+    font-weight: 700;
+    animation: fadeIn 1s ease-out forwards;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 50px; /* Larger gap between info and form */
+    align-items: flex-start; /* Align items at the top */
+}
+
+.contact-info-block {
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* Space between contact items */
+    animation: fadeInUp 0.8s ease-out forwards; /* Animation for the whole block */
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start; /* Align icon and text to the top */
+    text-align: left;
+    gap: 20px;
+}
+
+.contact-item .icon-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(85, 127, 97, 0.1); /* Light green background for icon area */
+    border-radius: 10px;
+    padding: 12px;
+    min-width: 60px; /* Ensure icon area has a consistent width */
+    height: 60px;
+}
+
+.contact-icon {
+    font-size: 2em;
+    color: var(--primary-color);
+    width: 30px; /* Icon size */
+    height: 30px;
+}
+
+.contact-item .text-content h3 {
+    font-size: 1.4em;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.contact-item .text-content p {
+    font-size: 1em;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.contact-form-block {
+    background-color: var(--white-color);
+    border-radius: 12px;
+    box-shadow: 0 8px 25px var(--card-shadow-color);
+    padding: 40px;
+    animation: fadeInUp 0.8s ease-out forwards;
+    animation-delay: 0.2s; /* Delay form animation */
+}
+
+.contact-form-block form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 1.05em;
+    color: var(--text-color);
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: 100%;
+    padding: 15px 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+    font-family: inherit;
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(85, 127, 97, 0.2);
+    outline: none; /* Remove default outline */
+}
+
+.form-group textarea {
+    resize: vertical; /* Allow vertical resizing */
+}
+
+.btn-submit-contact {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 3px 10px rgba(85, 127, 97, 0.3);
+    margin-top: 10px; /* Space above the button */
+}
+
+.btn-submit-contact:hover {
+    background-color: var(--accent-color);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(85, 127, 97, 0.4);
+}
+
+/* Responsive Adjustments for Contact Page */
+@media (max-width: 768px) {
+    .contact-section .section-title {
+        font-size: 2.5em;
+        margin-bottom: 50px;
+    }
+    .contact-grid {
+        grid-template-columns: 1fr; /* Stack info and form */
+        gap: 30px;
+    }
+    .contact-form-block {
+        padding: 30px;
+    }
+    .btn-submit-contact {
+        font-size: 1em;
+        padding: 12px 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-section .section-title {
+        font-size: 2em;
+    }
+    .contact-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .contact-item .icon-wrapper {
+        margin-bottom: 10px;
+    }
+    .contact-form-block {
+        padding: 25px;
+    }
+    .form-group label {
+        font-size: 1em;
+    }
+    .form-group input,
+    .form-group textarea {
+        padding: 12px 15px;
+    }
+}
+
+/* --- End of New Styles for Contact Page --- */
+/* --- New Styles for Cart Page --- */
+
+.cart-section {
+    padding: 100px 0;
+    background-color: var(--white-color);
+}
+
+.cart-section .section-title {
+    text-align: center;
+    font-size: 3.2em;
+    margin-bottom: 70px;
+    color: var(--text-color);
+    font-weight: 700;
+    animation: fadeIn 1s ease-out forwards;
+}
+
+.cart-empty-message {
+    text-align: center;
+    font-size: 1.5em;
+    color: var(--light-text-color);
+    padding: 50px 0;
+    animation: fadeIn 1s ease-out forwards;
+}
+
+.cart-items-container {
+    margin-bottom: 40px;
+}
+
+.cart-item {
+    background-color: var(--white-color);
+    border-radius: 12px;
+    box-shadow: 0 8px 25px var(--card-shadow-color);
+    margin-bottom: 25px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.cart-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px var(--card-hover-shadow-color);
+}
+
+.cart-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0; /* Prevent image from shrinking */
+}
+
+.cart-item-details {
+    flex-grow: 1; /* Allows details to take available space */
+}
+
+.cart-item-details h3 {
+    font-size: 1.4em;
+    margin-bottom: 8px;
+    color: var(--text-color);
+    font-weight: 700;
+}
+
+.cart-item-details .price {
+    font-size: 1.2em;
+    color: var(--primary-color);
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.cart-item-quantity {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.cart-item-quantity label {
+    font-size: 0.95em;
+    color: var(--light-text-color);
+}
+
+.cart-item-quantity input[type="number"] {
+    width: 60px;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 1em;
+    font-family: inherit;
+}
+
+.cart-item-quantity input[type="number"]::-webkit-outer-spin-button,
+.cart-item-quantity input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+.cart-item-quantity input[type="number"][type="number"] 
+{ -moz-appearance: textfield;
+}
+
+
+.cart-item-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Align buttons to the right */
+    gap: 10px;
+}
+
+.btn-remove-item {
+    background-color: transparent;
+    color: #e74c3c; /* Red color for remove */
+    border: none;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: color 0.3s ease;
+}
+
+.btn-remove-item:hover {
+    color: #c0392b; /* Darker red on hover */
+}
+
+.cart-summary {
+    background-color: var(--white-color);
+    border-radius: 12px;
+    box-shadow: 0 8px 25px var(--card-shadow-color);
+    padding: 30px;
+    text-align: right;
+    margin-top: 30px;
+    animation: fadeInUp 1s ease-out forwards;
+    animation-delay: 0.4s;
+}
+
+.cart-summary h3 {
+    font-size: 1.8em;
+    color: var(--text-color);
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.cart-summary h3 span {
+    color: var(--primary-color);
+}
+
+.btn-checkout {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    padding: 15px 35px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 15px rgba(85, 127, 97, 0.3);
+}
+
+.btn-checkout:hover {
+    background-color: var(--accent-color);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(85, 127, 97, 0.4);
+}
+
+/* Header Cart Icon Styling */
+.header .cart {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    color: var(--light-text-color);
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.header .cart:hover {
+    color: var(--primary-color);
+}
+
+.cart-icon svg {
+    fill: currentColor; /* Use the color of the parent element */
+    width: 22px; /* Slightly smaller icon */
+    height: 22px;
+    margin-bottom: 2px; /* Small adjustment for alignment */
+}
+
+.cart-count {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: inline-flex; /* Center text */
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8em;
+    font-weight: bold;
+    position: relative; /* For potential future positioning adjustments */
+    top: -8px; /* Adjust position to look like it's 'on' the icon */
+}
+
+
+/* Responsive Adjustments for Cart Page */
+@media (max-width: 768px) {
+    .cart-section .section-title {
+        font-size: 2.5em;
+    }
+    .cart-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+    }
+    .cart-item img {
+        width: 80px;
+        height: 80px;
+    }
+    .cart-item-details {
+        text-align: center;
+    }
+    .cart-item-quantity {
+        justify-content: center;
+    }
+    .cart-item-actions {
+        flex-direction: row;
+        justify-content: center;
+        gap: 15px;
+        width: 100%;
+    }
+    .cart-summary {
+        text-align: center;
+    }
+    .cart-summary h3 {
+        font-size: 1.6em;
+    }
+    .btn-checkout {
+        width: 100%;
+        max-width: 250px;
+    }
+    .header .cart {
+        gap: 5px;
+    }
+    .cart-count {
+        width: 22px;
+        height: 22px;
+        font-size: 0.7em;
+    }
+}
+
+@media (max-width: 480px) {
+    .cart-section .section-title {
+        font-size: 2em;
+    }
+    .cart-empty-message {
+        font-size: 1.2em;
+    }
+    .cart-item {
+        padding: 20px;
+    }
+    .cart-item-details h3 {
+        font-size: 1.3em;
+    }
+    .cart-item-quantity input[type="number"] {
+        width: 50px;
+    }
+    .btn-remove-item {
+        font-size: 0.8em;
+    }
+    .cart-summary h3 {
+        font-size: 1.5em;
+    }
+    .btn-checkout {
+        font-size: 1em;
+        padding: 12px 25px;
+    }
+}
+
+/* --- End of New Styles for Cart Page --- */
+/* --- NEW: Flyout Animation Styles for Cart --- */
+.flyout-item {
+    position: fixed;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 0.8em;
+    font-weight: bold;
+    pointer-events: none; /* So it doesn't interfere with mouse events */
+    opacity: 1;
+    transition: transform 0.6s ease-in-out, opacity 0.6s ease-in-out;
+    z-index: 9999; /* Ensure it's on top of everything */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    white-space: nowrap; /* Prevent text wrapping */
+    display: inline-block; /* Make it behave like an element that can have transform */
+}
+
+/* Styles for the header cart icon and count */
+.header .cart {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    color: var(--light-text-color);
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.header .cart:hover {
+    color: var(--primary-color);
+}
+
+.cart-icon svg {
+    fill: currentColor; /* Use the color of the parent element */
+    width: 22px; /* Slightly smaller icon */
+    height: 22px;
+    margin-bottom: 2px; /* Small adjustment for alignment */
+}
+
+.cart-count {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: inline-flex; /* Center text */
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8em;
+    font-weight: bold;
+    position: relative;
+    top: -8px; /* Adjust position to look like it's 'on' the icon */
+}
+
+/* --- End New Styles for Cart Page --- */
+/* --- New Styles for Create Bouquet Page --- */
+
+.create-bouquet-section {
+    padding: 100px 0;
+    background-color: var(--white-color);
+}
+
+.create-bouquet-section .section-title {
+    text-align: center;
+    font-size: 3.2em;
+    margin-bottom: 70px;
+    color: var(--text-color);
+    font-weight: 700;
+    animation: fadeIn 1s ease-out forwards;
+}
+
+.create-bouquet-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 60px; /* More space between description and form */
+    align-items: flex-start; /* Align items at the top */
+}
+
+.create-bouquet-description {
+    animation: fadeInUp 0.8s ease-out forwards;
+    padding-top: 20px; /* Align with form block's padding */
+}
+
+.create-bouquet-description h3 {
+    font-size: 2em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.create-bouquet-description p {
+    font-size: 1.05em;
+    color: var(--text-color);
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+.create-bouquet-description p:last-child {
+    margin-bottom: 0;
+}
+
+.create-bouquet-form-block {
+    background-color: var(--white-color);
+    border-radius: 12px;
+    box-shadow: 0 8px 25px var(--card-shadow-color);
+    padding: 40px;
+    animation: fadeInUp 0.8s ease-out forwards;
+    animation-delay: 0.2s; /* Delay form animation */
+}
+
+.create-bouquet-form-block form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.create-bouquet-form-block .form-group label {
+    display: block;
+    font-size: 1.05em;
+    color: var(--text-color);
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.create-bouquet-form-block .form-group input[type="text"],
+.create-bouquet-form-block .form-group input[type="email"],
+.create-bouquet-form-block .form-group textarea {
+    width: 100%;
+    padding: 15px 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+    font-family: inherit;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.create-bouquet-form-block .form-group input:focus,
+.create-bouquet-form-block .form-group textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(85, 127, 97, 0.2);
+    outline: none;
+}
+
+.create-bouquet-form-block .form-group textarea {
+    resize: vertical;
+}
+
+.create-bouquet-form-block .form-actions {
+    display: flex;
+    flex-wrap: wrap; /* Allow buttons to wrap */
+    justify-content: center; /* Center buttons */
+    gap: 15px; /* Space between buttons */
+    margin-top: 10px;
+}
+
+.btn-submit-create {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 3px 10px rgba(85, 127, 97, 0.3);
+}
+
+.btn-submit-create:hover {
+    background-color: var(--accent-color);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(85, 127, 97, 0.4);
+}
+
+.btn-back {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    padding: 15px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 700;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn-back:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(85, 127, 97, 0.3);
+}
+
+/* Responsive Adjustments for Create Bouquet Page */
+@media (max-width: 768px) {
+    .create-bouquet-section .section-title {
+        font-size: 2.5em;
+        margin-bottom: 50px;
+    }
+    .create-bouquet-content {
+        grid-template-columns: 1fr; /* Stack description and form */
+        text-align: center;
+    }
+    .create-bouquet-description {
+        padding-top: 0;
+        margin-bottom: 30px;
+    }
+    .create-bouquet-form-block {
+        padding: 30px;
+    }
+    .create-bouquet-form-block .form-group label {
+        font-size: 1em;
+    }
+    .create-bouquet-form-block .form-group input,
+    .create-bouquet-form-block .form-group textarea {
+        padding: 12px 15px;
+    }
+    .form-actions {
+        flex-direction: column; /* Stack buttons vertically */
+        align-items: center;
+    }
+    .btn-submit-create, .btn-back {
+        width: 100%;
+        max-width: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .create-bouquet-section .section-title {
+        font-size: 2em;
+    }
+    .create-bouquet-description h3 {
+        font-size: 1.6em;
+    }
+    .create-bouquet-description p {
+        font-size: 0.95em;
+    }
+    .create-bouquet-form-block {
+        padding: 25px;
+    }
+    .btn-submit-create, .btn-back {
+        font-size: 1em;
+        padding: 12px 25px;
+    }
+}
+
+/* --- End of New Styles for Create Bouquet Page --- */
